@@ -66,20 +66,32 @@ $_mobile-list-spacing: govuk-spacing(6);
 
 .app-subnav {
   @include govuk-font(19);
+  padding-top: govuk-spacing(4);
 }
 
 .app-subnav__section {
+  margin: 0 0 govuk-spacing(4);
   padding: 0 0 govuk-spacing(4);
   list-style-type: none;
   border-bottom: 1px solid govuk-functional-colour(border);
 
   &:last-child {
+    padding: 0;
     border-bottom: none;
   }
 }
 
+.app-subnav__section--topic {
+  padding: 0;
+  border-bottom: none;
+}
+
 .app-subnav__topic-heading {
-  font: inherit;
+  @include govuk-font-size($size: 19);
+  @include govuk-typography-weight-bold;
+  margin: 0;
+  padding: govuk-spacing(2) govuk-spacing(3) govuk-spacing(2) 0;
+  color: govuk-colour("black", $variant: "tint-25");
 }
 
 .app-subnav__link {

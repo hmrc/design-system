@@ -43,7 +43,7 @@
               <h3 class="app-subnav__topic-heading">{{ topic }}</h3>
             {% endif %}
 
-            <ul class="app-subnav__section">
+            <ul class="app-subnav__section{% if topic !== "none" %} app-subnav__section--topic{% endif %}">
               {% for item in items %}
                 {%- set isActive = item.filepath ~ '/' === filepath -%}
 
