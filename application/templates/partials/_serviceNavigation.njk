@@ -1,3 +1,7 @@
+{# This code is based on code from https://github.com/alphagov/govuk-frontend/blob/6b76778aca4598e3a2c4fa17786258a50f7322ac/packages/govuk-frontend/src/govuk/components/service-navigation/template.njk
+ # The aria-current attribute logic has been removed from .govuk-service-navigation__text as we handle this ourselves in the sub-navigation
+ #}
+
 {% macro govukServiceNavigation(params) %}
   {% from "govuk/macros/attributes.njk" import govukAttributes %}
 
