@@ -21,6 +21,50 @@
   <div class="app-pane__header">
     
 
+
+
+
+  
+  
+  
+  
+
+
+  
+
+  
+
+  
+  
+  
+  
+
+
+  
+
+  
+
+  
+  
+  
+  
+
+
+  
+
+  
+
+  
+  
+  
+  
+
+
+  
+
+  
+
+
 <header class="hmrc-internal-header">
   <div class="govuk-width-container">
     <div class="hmrc-internal-header__logo">
@@ -51,52 +95,115 @@
 </header>
 
 
+
+  
+  
+    <div 
+  class="govuk-service-navigation app-service-navigation"
+  data-module="govuk-service-navigation"
+  >
+      
+    <div class="govuk-width-container">
+
+      <div class="govuk-service-navigation__container">
+        
+        
+
+        
+        
+        
+        
+          <nav aria-label="Sections menu" class="govuk-service-navigation__wrapper">
+            
+            <button type="button" class="govuk-service-navigation__toggle govuk-js-service-navigation-toggle" aria-controls="navigation" hidden aria-hidden="true">
+              Menu
+            </button>
+            
+
+            <ul class="govuk-service-navigation__list" id="navigation" >
+
+              
+                
+
+                
+                <li class="govuk-service-navigation__item">
+                  
+                    <a class="govuk-service-navigation__link" href="/hmrc-design-patterns/">
+                      
+                  
+                  Patterns for services
+                
+                    </a>
+                  
+                </li>
+              
+                
+
+                
+                <li class="govuk-service-navigation__item">
+                  
+                    <a class="govuk-service-navigation__link" href="/patterns-hmrc-govuk-team/">
+                      
+                  
+                  Patterns for GOV.UK
+                
+                    </a>
+                  
+                </li>
+              
+                
+
+                
+                <li class="govuk-service-navigation__item">
+                  
+                    <a class="govuk-service-navigation__link" href="/hmrc-content-style-guide/">
+                      
+                  
+                  Style guide
+                
+                    </a>
+                  
+                </li>
+              
+                
+
+                
+                <li class="govuk-service-navigation__item">
+                  
+                    <a class="govuk-service-navigation__link" href="/guidance-for-designers/">
+                      
+                  
+                  Guidance for designers
+                
+                    </a>
+                  
+                </li>
+              
+
+              </ul>
+          </nav>
+        
+      </div>
+
+      </div>
+  
+    </div>
+  
+
+
+
   </div>
 
   <div class="app-pane__body govuk-width-container">
-
     
     
-    <div data-module="subnav-toggle">
-      <div class="app-subnav-toggle">
-        <button hidden aria-controls="app-navigation" class="app-subnav-toggle__button">Menu</button>
-      </div>
 
-        <nav role="navigation" aria-labelledby="nav-header" class="app-pane__subnav" id="app-navigation">
+    <nav role="navigation" aria-labelledby="nav-header" class="app-pane__subnav">
+      <h2 class="govuk-heading-m govuk-visually-hidden" id="nav-header"><a href="/prototype-guidance/">Pages in this section</a></h2>
 
-          <h2 class="govuk-heading-m govuk-visually-hidden" id="nav-header"><a href="/prototype-guidance/">Pages in this section</a></h2>
+      <div class="app-subnav"></div>
+    </nav>
 
-          <div class="app-subnav"><ul class="app-subnav__section"><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/installing-prototype-kit">
-                        Installing the prototype kit
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/vs-code">
-                        Setting up Visual Studio Code
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/getting-started-html-css">
-                        Getting started with HTML and CSS
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/using-github">
-                        Using GitHub
-                      </a>
-                    </li><li class="app-subnav__section-item app-subnav__section-item--current">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/setting-up-different-versions-of-your-prototype">
-                        Setting up different versions of your prototype
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/show-different-pages-based-on-answers">
-                        Show different pages based on user answers
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/where-to-go-for-support">
-                        Where to go for support
-                      </a>
-                    </li></ul></div>
-        </nav>
-    </div>
     <div class="app-pane__content">
       
         <a href="javascript:history.back()" class="govuk-back-link">Back</a>
@@ -114,136 +221,7 @@
   
   
 
-
-<p class="govuk-body">Versioning allows you to maintain multiple iterations of your prototype without affecting previous versions.</p>
-
-<p class="govuk-body">This is particularly useful for:</p>
-<ul class="govuk-list govuk-list--bullet">
-  <li>user research — keep an older version live while testing a new one</li>
-  <li>stakeholder feedback — compare multiple versions side-by-side to collaborate more effectively</li>
-  <li>incremental changes — modify and improve designs easily without breaking existing functionality</li>
-</ul>
-
-<p class="govuk-body">It’s important to keep track of what changes you make and why. Consider using an index page to note these down or a separate changelog.</p>
-
-<h2 class="govuk-heading-l">Key features</h2>
-
-<ul class="govuk-list govuk-list--bullet">
-  <li>version-agnostic forms — HTML forms do not require hardcoded <code class="govuk-code">action</code> attributes</li>
-  <li>automated routing and redirects — a function automatically prefixes all redirects</li>
-  <li>scalable and maintainable — adding a new version is straightforward</li>
-</ul>
-
-<h2 class="govuk-heading-l">Folder structure</h2>
-
-    <div class="app-code-snippet">
-      <pre ><code class="govuk-body-s">/project-root
-├── app/
-│   ├── routes.js
-│   └── views/
-│       ├── v1/
-│       │   ├── routing.js
-│       │   ├── question-1.html
-│       │   ├── question-2.html
-│       │   └── nested/
-│       │       ├── question-1.html
-│       │       └── question-2.html
-│       └── v2/
-│           ├── routing.js
-│           ├── question-1.html
-│           └── question-2.html</code></pre>
-    </div>
-
-
-<ul class="govuk-list govuk-list--bullet">
-  <li><code class="govuk-code">routes.js</code> — this is the central routing file, it mounts each version’s router under its respective path (such as, <code class="govuk-code">/v1</code> or <code class="govuk-code">/v2</code>)</li>
-  <li><code class="govuk-code">routing.js</code> — these files define the routes and ensure that all navigation stays within the correct version</li>
-</ul>
-
-<h2 class="govuk-heading-l">Example question page</h2>
-
-    <div class="app-code-snippet app-code-snippet--copy">
-      <pre data-module="app-copy"><code class="govuk-body-s">&lt;form method=&quot;post&quot; novalidate&gt;
-    &lt;h1 class=&quot;govuk-heading-xl&quot;&gt;Question 1&lt;/h1&gt;
-    &lt;button type=&quot;submit&quot; class=&quot;govuk-button&quot; data-module=&quot;govuk-button&quot;&gt;
-        Continue
-    &lt;/button&gt;
-&lt;/form&gt;</code></pre>
-    </div>
-
-
-<p class="govuk-body">The <code class="govuk-code">&lt;form&gt;</code> element should not have an <code class="govuk-code">action</code> attribute.</p>
-
-<h2 class="govuk-heading-l">Automatic redirects</h2>
-
-<p class="govuk-body">This ensures that redirects always include the correct version prefix. If you call <code class="govuk-code">res.redirect('/question-2')</code>, it automatically updates to <code class="govuk-code">/v1/question-2</code> or <code class="govuk-code">/v2/question-2</code>, depending on the version.</p>
-
-<p class="govuk-body">This code should go in the <code class="govuk-code">routing.js</code> file for each version.</p>
-
-    <div class="app-code-snippet app-code-snippet--copy">
-      <pre data-module="app-copy"><code class="govuk-body-s">module.exports = () =&gt; {
-  const govukPrototypeKit = require(&#39;govuk-prototype-kit&#39;);
-  const subRouter = govukPrototypeKit.requests.setupRouter();
-
-  subRouter.use((req, res, next) =&gt; {
-    const originalRedirect = res.redirect;
-    res.redirect = function(url) {
-      if (url.startsWith(&#39;/&#39;) &amp;&amp; !url.startsWith(req.baseUrl)) {
-        url = req.baseUrl + url;
-      }
-
-      return originalRedirect.call(this, url);
-    };
-
-    next();
-  });
-
-  subRouter.post(&#39;/question-1&#39;, (req, res) =&gt; {
-    res.redirect(&#39;/question-2&#39;);
-  });
-
-  subRouter.post(&#39;/question-2&#39;, (req, res) =&gt; {
-    res.redirect(&#39;/question-1&#39;);
-  });
-
-  return subRouter;
-};</code></pre>
-    </div>
-
-
-<p class="govuk-body">You must type out the full path for the question page and the redirect page (for example, <code class="govuk-code">/question-1</code> or <code class="govuk-code">/question-2</code>). You do not need to include <code class="govuk-code">v1</code> or <code class="govuk-code">v2</code>—this is handled automatically. However, if your version folder contains subdirectories, you should include the full nested path (such as, <code class="govuk-code">/nested/question-1</code>).</p>
-
-<p class="govuk-body">The <code class="govuk-code">subRouter</code> function should be used instead of the main <code class="govuk-code">router</code> function.</p>
-
-<p class="govuk-body">Check out the <a class="govuk-link" href="https://github.com/hmrc/govuk-prototype-kit-version-control" target="_blank">GitHub repository</a> for a working example.</p>
-
-<h2 class="govuk-heading-l">Mounting version-specific routers</h2>
-
-    <div class="app-code-snippet app-code-snippet--copy">
-      <pre data-module="app-copy"><code class="govuk-body-s">const govukPrototypeKit = require(&#39;govuk-prototype-kit&#39;);
-const router = govukPrototypeKit.requests.setupRouter();
-
-router.use(&#39;/v1&#39;, require(&#39;./views/v1/routing&#39;)());
-router.use(&#39;/v2&#39;, require(&#39;./views/v2/routing&#39;)());
-
-module.exports = router;</code></pre>
-    </div>
-
-
-<p class="govuk-body">This is the <code class="govuk-code">routes.js</code> file. It mounts the <code class="govuk-code">routing.js</code> files from each version.</p>
-
-<h2 class="govuk-heading-l">Creating a new version</h2>
-
-<ol class="govuk-list govuk-list--number">
-  <li>Duplicate the <code class="govuk-code">v2</code> folder and rename it to <code class="govuk-code">v3</code>. This will create a copy of all pages and routes, so you can update them without affecting previous versions.</li>
-  <li>Open the <code class="govuk-code">routes.js</code> file and add the following line to mount your new version:
-          <div class="app-code-snippet app-code-snippet--copy">
-      <pre data-module="app-copy"><code class="govuk-body-s">router.use(&#39;/v3&#39;, require(&#39;./views/v3/routing&#39;)());</code></pre>
-    </div>
-
-      This ensures that requests to <code class="govuk-code">/v3</code> are handled by the <code class="govuk-code">v3</code> routing file.</li>
-  <li>Edit the files inside the <code class="govuk-code">v3</code> folder to make your changes.</li>
-</ol>
+<p class="govuk-body">This page has moved to <a href="/guidance-for-designers/prototype-guidance/setting-up-different-versions-of-your-prototype/" class="govuk-link">the guidance for designers section</a>.</p>
 </div>
         </div>
       </main>
