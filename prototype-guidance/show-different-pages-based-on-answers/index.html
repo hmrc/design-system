@@ -21,6 +21,50 @@
   <div class="app-pane__header">
     
 
+
+
+
+  
+  
+  
+  
+
+
+  
+
+  
+
+  
+  
+  
+  
+
+
+  
+
+  
+
+  
+  
+  
+  
+
+
+  
+
+  
+
+  
+  
+  
+  
+
+
+  
+
+  
+
+
 <header class="hmrc-internal-header">
   <div class="govuk-width-container">
     <div class="hmrc-internal-header__logo">
@@ -51,52 +95,115 @@
 </header>
 
 
+
+  
+  
+    <div 
+  class="govuk-service-navigation app-service-navigation"
+  data-module="govuk-service-navigation"
+  >
+      
+    <div class="govuk-width-container">
+
+      <div class="govuk-service-navigation__container">
+        
+        
+
+        
+        
+        
+        
+          <nav aria-label="Sections menu" class="govuk-service-navigation__wrapper">
+            
+            <button type="button" class="govuk-service-navigation__toggle govuk-js-service-navigation-toggle" aria-controls="navigation" hidden aria-hidden="true">
+              Menu
+            </button>
+            
+
+            <ul class="govuk-service-navigation__list" id="navigation" >
+
+              
+                
+
+                
+                <li class="govuk-service-navigation__item">
+                  
+                    <a class="govuk-service-navigation__link" href="/hmrc-design-patterns/">
+                      
+                  
+                  Patterns for services
+                
+                    </a>
+                  
+                </li>
+              
+                
+
+                
+                <li class="govuk-service-navigation__item">
+                  
+                    <a class="govuk-service-navigation__link" href="/patterns-hmrc-govuk-team/">
+                      
+                  
+                  Patterns for GOV.UK
+                
+                    </a>
+                  
+                </li>
+              
+                
+
+                
+                <li class="govuk-service-navigation__item">
+                  
+                    <a class="govuk-service-navigation__link" href="/hmrc-content-style-guide/">
+                      
+                  
+                  Style guide
+                
+                    </a>
+                  
+                </li>
+              
+                
+
+                
+                <li class="govuk-service-navigation__item">
+                  
+                    <a class="govuk-service-navigation__link" href="/guidance-for-designers/">
+                      
+                  
+                  Guidance for designers
+                
+                    </a>
+                  
+                </li>
+              
+
+              </ul>
+          </nav>
+        
+      </div>
+
+      </div>
+  
+    </div>
+  
+
+
+
   </div>
 
   <div class="app-pane__body govuk-width-container">
-
     
     
-    <div data-module="subnav-toggle">
-      <div class="app-subnav-toggle">
-        <button hidden aria-controls="app-navigation" class="app-subnav-toggle__button">Menu</button>
-      </div>
 
-        <nav role="navigation" aria-labelledby="nav-header" class="app-pane__subnav" id="app-navigation">
+    <nav role="navigation" aria-labelledby="nav-header" class="app-pane__subnav">
+      <h2 class="govuk-heading-m govuk-visually-hidden" id="nav-header"><a href="/prototype-guidance/">Pages in this section</a></h2>
 
-          <h2 class="govuk-heading-m govuk-visually-hidden" id="nav-header"><a href="/prototype-guidance/">Pages in this section</a></h2>
+      <div class="app-subnav"></div>
+    </nav>
 
-          <div class="app-subnav"><ul class="app-subnav__section"><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/installing-prototype-kit">
-                        Installing the prototype kit
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/vs-code">
-                        Setting up Visual Studio Code
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/getting-started-html-css">
-                        Getting started with HTML and CSS
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/using-github">
-                        Using GitHub
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/setting-up-different-versions-of-your-prototype">
-                        Setting up different versions of your prototype
-                      </a>
-                    </li><li class="app-subnav__section-item app-subnav__section-item--current">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/show-different-pages-based-on-answers">
-                        Show different pages based on user answers
-                      </a>
-                    </li><li class="app-subnav__section-item">
-                      <a class="app-subnav__link govuk-link" href="/prototype-guidance/where-to-go-for-support">
-                        Where to go for support
-                      </a>
-                    </li></ul></div>
-        </nav>
-    </div>
     <div class="app-pane__content">
       
         <a href="javascript:history.back()" class="govuk-back-link">Back</a>
@@ -114,71 +221,7 @@
   
   
 
-
-<p class="govuk-body">By default, forms in the GOV.UK Prototype Kit send users to a single next page. But sometimes you’ll want to show different pages depending on how someone answers a question — for example, to collect more details if they select a certain option.</p>
-
-<p class="govuk-body">One way you can do this is by routing users based on their answers to either radio buttons or checkboxes.</p>
-
-<h2 class="govuk-heading-l">Routing radio buttons</h2>
-
-<p class="govuk-body">If you want to change which page is displayed based on someone’s radio button answers create a new page and follow the examples on the <a href="https://design-system.service.gov.uk/" class="govuk-link">GOV.UK Design System</a> for the <a href="https://design-system.service.gov.uk/components/radios/" class="govuk-link">radio component</a> and <a href="https://design-system.service.gov.uk/components/button/" class="govuk-link">button component</a> in the GOV.UK Design System.</p>
-
-<h3 class="govuk-heading-m">Example code Javascript</h3>
-
-<p class="govuk-body">Open <code>app/routes.js</code> under <code>//add your routes here</code>. Copy and paste the code and replacing the variables (in this case ‘/radios’ ‘this’ ‘Yes’ and ‘page-title’) with what you have in your prototype.</p>
-
-<p class="govuk-body">If you don’t know what these things are in your prototype then you can find more information <a href="https://prototype-kit.service.gov.uk/docs/create-routes" class="govuk-link">https://prototype-kit.service.gov.uk/docs/create-routes</a>.</p>
-
-    <div class="app-code-snippet app-code-snippet--copy">
-      <pre data-module="app-copy"><code class="govuk-body-s">router.post(&#39;/radios&#39;, function(request, response) {
-  if (req.session.data[&#39;this&#39;] == &#39;Yes&#39;) {
-    res.redirect(&#39;page-title&#39;);
-  } else {
-    res.redirect(&#39;page-title&#39;);
-  }
-})</code></pre>
-    </div>
-
-
-<h2 class="govuk-heading-l">Routing checkboxes</h2>
-
-<p class="govuk-body">If you want to change which page is displayed based on someone’s checkbox answers create a new page and follow the examples on the <a href="https://design-system.service.gov.uk/" class="govuk-link">GOV.UK Design System</a> for the <a href="https://design-system.service.gov.uk/components/checkboxes/" class="govuk-link">checkboxes component</a> and <a href="https://design-system.service.gov.uk/components/button/" class="govuk-link">button component</a> in the GOV.UK Design System.</p>
-
-<h3 class="govuk-heading-m">Example code Javascript</h3>
-
-<p class="govuk-body">Open <code>app/routes.js</code> under <code>//add your routes here</code>. Copy and paste the code and replacing the variables (in this case ‘/radios’ ‘this’ ‘Yes’ and ‘page-title’) with what you have in your prototype.</p>
-
-<p class="govuk-body">If you don’t know what these things are in your prototype then you can find more information <a href="https://prototype-kit.service.gov.uk/docs/create-routes" class="govuk-link">https://prototype-kit.service.gov.uk/docs/create-routes</a>.</p>
-
-
-    <div class="app-code-snippet app-code-snippet--copy">
-      <pre data-module="app-copy"><code class="govuk-body-s">router.post(&#39;/checkboxes&#39;, function(request, response) {
-  let exampleRoutes = request.session.data[&#39;example&#39;]
-
-  if(exampleRoutes.includes(&#39;this&#39;)) {
-    response.redirect(&#39;page-title&#39;);
-  } else if(exampleRoute.includes(&#39;this&#39;) &amp;&amp; exampleRoute.includes(&#39;that&#39;)) {
-    response.redirect(&#39;page-title&#39;);
-  } else {
-    response.redirect(&#39;page-title&#39;);
-  }
-});</code></pre>
-    </div>
-
-
-<h2 class="govuk-heading-l">More routing strategies</h2>
-
-<p class="govuk-body">You can find examples of more complex routing strategies in our routing examples prototype.</p>
-
-<p class="govuk-body">This includes things like:</p>
-<ul class="govuk-list govuk-list--bullet">
-  <li>multiple conditions</li>
-  <li>routing based on user types</li>
-  <li>skipping questions</li>
-</ul>
-
-<p class="govuk-body"><a href="https://github.com/hmrc/prototype-examples-prototype/" class="govuk-link">https://github.com/hmrc/prototype-examples-prototype/</a></p>
-
+<p class="govuk-body">This page has moved to <a href="/guidance-for-designers/prototype-guidance/show-different-pages-based-on-answers/" class="govuk-link">the guidance for designers section</a>.</p>
 </div>
         </div>
       </main>
