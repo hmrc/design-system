@@ -6,13 +6,133 @@ topic: Prototype guidance
 order: 7
 ---
 
+<p class="govuk-body">HMRC prototypes are stored on GitHub. GitHub makes it easy to update and collaborate on files, including code, content, and design assets.</p>
+
+<p class="govuk-body">Interaction designers in HMRC need a GitHub account and an understanding of how to share and manage their prototypes on the platform.</p>
+
+<h2 class="govuk-heading-l">Before you start</h2>
+
+<p class="govuk-body">You must:</p>
+<ol class="govuk-list govuk-list--number">
+  <li><a class="govuk-link" href="https://docs.tax.service.gov.uk/mdtp-handbook/documentation/developer-set-up/install-git.html">Install Git on your computer</a></li>
+  <li><a class="govuk-link" href="https://docs.tax.service.gov.uk/mdtp-handbook/documentation/developer-set-up/join-hmrc-on-github.html">Join HMRC on GitHub and set up commit signing</a></li>
+  <li><a class="govuk-link" href="https://docs.tax.service.gov.uk/mdtp-handbook/documentation/developer-set-up/join-hmrc-on-github.html#if-you-are-a-designer-who-will-be-prototyping">Join the ‘Designers’ GitHub team</a> (if you’re an interaction designer)</li>
+</ol>
+
+<p class="govuk-body">You can use GitHub with software like GitHub Desktop or by inputting commands directly using the Terminal on a Mac. This guide focuses on working with GitHub using the Terminal. If you are unsure which method would work best for you, speak to your manager/senior designer in your area.</p>
+
+<h2 class="govuk-heading-l">How GitHub works</h2>
+
+<p class="govuk-body">Git is a <a class="govuk-link" href="https://en.wikipedia.org/wiki/Version_control">version control</a> tool used to track and manage code changes. GitHub is the cloud-based platform we use in HMRC to store, share, and collaborate on our projects.</p>
+
+<h3 class="govuk-heading-m">Git workflow</h3>
+
+<p class="govuk-body">A basic project using git has three parts:</p>
+<ul class="govuk-list govuk-list--bullet">
+  <li><span class="govuk-body govuk-!-font-weight-bold">Working Directory</span> – where you’ll be doing all the work: creating, editing, deleting and organising files</li>
+  <li><span class="govuk-body govuk-!-font-weight-bold">Staging Area</span> – where you’ll list changes you make to the working directory</li>
+  <li><span class="govuk-body govuk-!-font-weight-bold">Repository</span> – where Git permanently stores those changes as different versions</li>
+</ul>
+
+<p class="govuk-body">The repository can be ‘local’ (stored on your computer) or ‘remote’ (stored on GitHub).</p>
+
+<h3 class="govuk-heading-m">Branches</h3>
+
+<p class="govuk-body">A branch is a way of pinpointing specific changes. Branches allow developers and designers to work on code in isolation. A designer’s work can then be reviewed against the ‘main’ branch of code.</p>
+
+<p class="govuk-body">You can check what branch you are working on by typing <code>git status</code> into your terminal. Once you have found the correct branch, you can run <code>git pull</code> to download the latest version of code from the remote repository.</p>
+
+<p class="govuk-body">You will need to include in your pull command the name of your ‘remote’ and the name of the branch you want to download. In our example, the remote is called ‘origin’ and the branch we want to copy down is called ‘main’. This is a standard set up, and is likely to be the same for you.</p>
+
+<p class="govuk-body">Now you can use your code editor, such as <a class="govuk-link" href="/guidance-for-designers/prototype-guidance/vs-code/">Visual Studio Code</a>, to update any files you want to change.</p>
+
+<h3 class="govuk-heading-m">Saving changes</h3>
+
+<p class="govuk-body">In Git, changes are saved with a ‘commit’. A commit captures the changes you have made at a certain time.</p>
+
+<p class="govuk-body">Each commit has an associated commit message, which explains why a particular change was made. Commit messages capture the history of your changes so that other contributors can understand what you’ve done and why.</p>
+
+<p class="govuk-body">Commit messages start with <code>-m</code> followed by a message describing what changed.</p>
+
+<p class="govuk-body">Standard conventions for commit messages are:</p>
+<ul class="govuk-list govuk-list--bullet">
+  <li>must be in quotation marks</li>
+  <li>written in the present tense</li>
+  <li>should be brief (50 characters or less) when using <code>-m</code></li>
+</ul>
+
+<h3 class="govuk-heading-m">Sharing changes</h3>
+
+<p class="govuk-body">Once you have made changes to your git repository on your local machine, you can share them to your remote repository.</p>
+
+<p class="govuk-body">In the example below, the commits are being pushed to a branch called ‘newFeature’, on a remote repository called ‘origin’.</p>
+
+<p class="govuk-body">It is best practice not to push your changes directly to main and instead navigate to GitHub to check and merge those changes into main once you are happy.</p>
+
+<h3 class="govuk-heading-m">Merging changes</h3>
+
+
+<p class="govuk-body">Now that you have pushed your changes to the external repository, you can open a ‘pull request’ on GitHub. A pull request is a proposal to merge a set of changes from one branch into another.</p>
+
+<p class="govuk-body">In HMRC, designers often work in project teams that review each other’s pull requests to ensure that no issues have been created because designers have been working on the same files within a prototype.</p>
+
+<p class="govuk-body">How to open a pull request:</p>
+<ol class="govuk-list govuk-list--number">
+  <li>Click ‘create pull request’ at the bottom of the pull request form.</li>
+  <li>If no issues are detected, you can go ahead and press ‘merge pull request’. This action merges your changes into the main repository.</li>
+</ol>
+
+<p class="govuk-body">The branch you have been working on should now be merged with your repository. If your GitHub repository is linked to hosting services such as Heroku, which is by default for HMRC prototypes, this code will be used to run your updated prototype.</p>
+
+<p class="govuk-body">Don’t forget that when you go to make your next set of changes, it’s important to set up your new working branch, and pull down any new changes that have been made to the main codebase on GitHub, particularly if you are collaborating with other designers.</p>
+
+<h2 class="govuk-heading-l">Terminal Command Cheat Sheet</h2>
+
+<h3 class="govuk-heading-m">Remotes</h3>
+
+<ul class="govuk-list govuk-list--bullet">
+  <li><code>git remote -v</code> to check for remote repositories linked to your local git repository</li>
+  <li><code>git remote rm &lt;name&gt;</code> to remove a remote from a repository, where <code>&lt;name&gt;</code> is something like ‘origin’</li>
+  <li><code>git remote add <name> <URL></code> to add a <strong>NEW</strong> remote to a repo</li>
+</ul>
+
+<h3 class="govuk-heading-m">Branching</h3>
+<ul class="govuk-list govuk-list--bullet">
+  <li><code>git branch &lt;branch name&gt;</code> creates a new branch</li>
+  <li><code>git branch</code> to see local branches</li>
+  <li><code>git branch -r</code> to see remote branches</li>
+  <li><code>git branch -a</code> to see local AND remote branches</li>
+  <li><code>git branch -d &lt;branch name&gt;</code> to delete branch</li>
+  <li><code>git checkout &lt;branch-name&gt;</code> to move to that branch</li>
+</ul>
+
+<h3 class="govuk-heading-m">Getting code from GitHub</h3>
+<ol class="govuk-list govuk-list--number">
+  <li><code>git checkout &lt;branch-name&gt;</code> to move to the branch you want to pull code changes to</li>
+  <li><code>git pull origin main</code> <strong>should</strong> pull down changes from main code base and merge them in to your current branch</li>
+</ol>
+
+<h3 class="govuk-heading-m">Making and saving changes to your repository</h3>
+<ul class="govuk-list govuk-list--bullet">
+  <li><code>git status</code> to see any unstaged or staged changes in your current git repository, as well as your current branch</li>
+  <li><code>git add .</code> OR <code>git add &lt;file&gt;</code> to stage any changes in the staging area</li>
+  <li><code>git restore .</code> to revert all unstaged changes in git</li>
+  <li><code>git commit -m ‘message’</code> to save your changes by committing them</li>
+</ul>
+
+<h3 class="govuk-heading-m">Pushing code changes to GitHub</h3>
+
+<ul class="govuk-list govuk-list--bullet">
+  <li><code>git push origin &lt;branch-name&gt;</code> to push your changes to a remote repository</li>
+</ul>
+
 <p class="govuk-body">In HMRC we store our prototypes on GitHub, so every designer needs a GitHub account and to know how to share and manage their prototypes on the platform.</p>
 
 <p class="govuk-body">GitHub makes it easy to store, update, and collaborate on files — including code, content, and design assets. It also helps us work in the open when appropriate, and track changes over time.</p>
 
 <h2 class="govuk-heading-l">Get set up on GitHub</h2>
 
-<p class="govuk-body">You can use an existing GitHub account if you have one or you can create a new one. Full guidance on setting up your account and being added to the HMRC organisation is available in the <a href="https://docs.tax.service.gov.uk/mdtp-handbook/documentation/developer-set-up/join-hmrc-on-github.html" class="govuk-link">MDTP handbook</a>.</p>
+<p class="govuk-body">You can use an existing GitHub account if you have one or you can create a new one. Full guidance on setting up your account and being added to the HMRC organisation is available in the M<a class="govuk-link" href="https://docs.tax.service.gov.uk/mdtp-handbook/documentation/developer-set-up/join-hmrc-on-github.html">MDTP handbook</a>.</p>
 
 <p class="govuk-body">Please remember that a GitHub account is a public profile, linking you to HMRC.</p>
 
@@ -20,7 +140,7 @@ order: 7
 
 <p class="govuk-body">If you’re new to using Git, GitHub publishes and manages a number of tutorials to help you get started.</p>
 
-<h3 class="govuk-heading-m"><a href="https://docs.github.com/en/get-started/quickstart" class="govuk-link">GitHub getting started guide</a></h3>
+<h3 class="govuk-heading-m"><a href="https://docs.github.com/en/get-started/start-your-journey" class="govuk-link">GitHub getting started guide</a></h3>
 
 <p class="govuk-body">A clear, official walkthrough for complete beginners. Great place to start.</p>
 
@@ -28,11 +148,11 @@ order: 7
 
 <p class="govuk-body">Printable, simple reference for the most common commands.</p>
 
-<h3 class="govuk-heading-m"><a href="https://docs.github.com/en/get-started/quickstart/github-flow" class="govuk-link">GitHub Flow explained</a></h3>
+<h3 class="govuk-heading-m"><a href="https://docs.github.com/en/get-started/using-github/github-flow" class="govuk-link">GitHub Flow explained</a></h3>
 
 <p class="govuk-body">Introduces key ideas like branching, pull requests, and code review in plain English.</p>
 
-<h3 class="govuk-heading-m"><a href="https://docs.github.com/en/get-started/quickstart/github-glossary" class="govuk-link">GitHub glossary</a></h3>
+<h3 class="govuk-heading-m"><a href="https://docs.github.com/en/get-started/learning-about-github/github-glossary" class="govuk-link">GitHub glossary</a></h3>
 
 <p class="govuk-body">Explains key terms like ‘branch’, ‘commit’, and ‘merge’ in friendly, non-intimidating language.</p>
 
